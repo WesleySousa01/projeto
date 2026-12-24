@@ -42,11 +42,12 @@ body * {
 }
 
 #conteiner {
-    width: 360px;
+    width: 100%;
     /*height: 712px; (o comando que determina a autura no conteiner foi removido para a altura da página ficar fluida, devido a rolagem da página)*/
     /*border: 1px solid red; (usei esse comando para colocar bordas vermelhara para facilitar o entendimento de como funciona as caixas(box) do HTML.)*/
     /*margin-right: auto;
     margin-left: auto;*/
+    max-width: 588px;
     margin: auto;
     /*margin-top: 56px;*(eu tambem poderia usar esse comando que eu mesmo pensei em usar para dar o espaço no conteiner)*/
     margin: 56px auto 0px;
