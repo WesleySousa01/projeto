@@ -217,10 +217,10 @@ footer {
 
 @keyframes slide-back {
     from {
-        right: 0;
+        left: 50%;
     }
 
     to {
-        right: 50%;
+        left: 0%;
     }
 }
